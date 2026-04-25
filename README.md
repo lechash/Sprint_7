@@ -8,7 +8,6 @@
 Sprint_7/
 │
 ├── tests/
-│   ├── __init__.py
 │   ├── test_courier_creation.py	# Тесты создания курьера
 │   ├── test_courier_login.py		# Тесты авторизации курьера
 │   ├── test_order_creation.py		# Тесты создания заказов
